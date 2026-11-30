@@ -1,4 +1,4 @@
-const PEOPLE = ["Henrique", "Jô", "Petter", "Yamila", "Kathy"];
+const PEOPLE = ["Henrique", "Jo", "Petter", "Yamila", "Kathy"];
 const SHEET = "Dados";
 const BASE = Date.UTC(2026, 10, 30); // 30/11/2026 (segunda)
 
