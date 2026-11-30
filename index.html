@@ -111,7 +111,7 @@ const LBL={free:"Disponível",busy:"Assumida",late:"Atrasada",done:"Concluída"}
 function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),2600)}
 
 let last="",picking=false,pend=false;
-const API="https://script.google.com/macros/s/AKfycby7OLV2iN35o8AvWBcPBAvqaC4MG9KbIqSlNMYIvrSYILLMMh8R84jRKq5GbzGswElx/exec";
+const API="https://script.google.com/macros/s/AKfycbzWAVm4fOuD-RpTZlkpzGvJwmCJN_th1Ag6SS6jEEmWT8uqJBvcCVnTPIDoAeY9fYGi/exec";
 function load(){
   fetch(API+"?action=get").then(r=>r.json()).then(m=>{
     live=true;$("#banner").innerHTML="";
