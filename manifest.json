@@ -1,0 +1,14 @@
+{
+  "name": "República Tcheca",
+  "short_name": "Tcheca",
+  "description": "Painel de limpeza da República Tcheca",
+  "start_url": "/republica-tcheca/",
+  "scope": "/republica-tcheca/",
+  "display": "standalone",
+  "background_color": "#f6c445",
+  "theme_color": "#f2a33a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
